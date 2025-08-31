@@ -2,8 +2,6 @@
 
 Welcome to **Ninja Adventure**, a classic 2D platformer game built entirely with HTML, CSS, and vanilla JavaScript. This project showcases the fundamentals of game development, including a game loop, sprite animations, physics, and collision detection, all rendered on an HTML5 Canvas.
 
-![Game Screenshot](GAME%20LOOP/resource/background.jpg)
-
 ## Description
 
 In this game, the player controls a ninja character with the goal of surviving as long as possible by jumping over obstacles that move across the screen. The game tracks the player's score based on the distance covered and features a life system. The game ends when the player runs out of lives.
