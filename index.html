@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>ONE PUNCH MAN</title>
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body onload="initGame()">
+
+
+  <div class="hud">
+    <div class="time">
+      ⏱ REMAINING TIME: <span id="time-value">100</span>s
+    </div>
+    <div class="instructions">
+      <strong>Controls:</strong><br/>
+      Enter = Run ↔ Idle<br/>
+      Space = Attack<br/>
+      J = Jump<br/>
+      K = Throw<br/>
+      S = Slide<br/>
+      C = Climb<br/>
+      G = Glide<br/>
+      D = Dead (demo)
+    </div>
+  </div>
+
+  <!-- Sprite -->
+  <img id="man" class="man" src="resource/Idle__1.png" alt="Hero"/>
+
+  <script src="script.js"></script>
+</body>
+</html>

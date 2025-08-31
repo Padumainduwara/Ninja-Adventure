@@ -1,0 +1,59 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Full-screen background */
+body {
+  background: url("resource/background.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+/* Heads-Up Display */
+.hud {
+  position: absolute;
+  width: 100%;
+  top: 0; left: 0;
+  pointer-events: none;
+}
+.time {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 18px;
+  display: inline-block;
+  margin: 12px 24px;
+}
+.instructions {
+  position: absolute;
+  top: 60px;
+  right: 24px;
+  background: rgba(0,0,0,0.6);
+  color: #eee;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: right;
+}
+
+/* Sprite styling */
+.man {
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  height: 175px;
+  user-select: none;
+  pointer-events: none;
+  /* smooth CSS transition if you ever snap left */
+  transition: left 0.1s linear;
+}
